@@ -28,7 +28,7 @@ myynh_check_hardware
 ynh_script_progression "Setting up source files..."
 
 ynh_setup_source --source_id="immich_prebuilt_$YNH_DEBIAN_VERSION" --dest_dir="$install_dir"
-ynh_setup_source --source_id="ffmpeg" --dest_dir="$install_dir/ffmpeg"
+ynh_setup_source --source_id="jellyfin-ffmpeg" --dest_dir="$install_dir/jellyfin-ffmpeg"
 mynh_install_geodata
 
 #=================================================
